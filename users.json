@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": 1765995705888,
+      "name": "Seif",
+      "email": "seif@gmail.com",
+      "age": 21
+    },
+    {
+      "id": 1765999575154,
+      "name": "Ahmed",
+      "email": "Ahmed@gmail.com",
+      "age": 50
+    }
+  ]
+}
